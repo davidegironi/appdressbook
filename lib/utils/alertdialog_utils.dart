@@ -4,7 +4,7 @@
 library;
 
 import 'package:appdressbook/main/app_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AlertDialogUtils {
   // show an alert dialog

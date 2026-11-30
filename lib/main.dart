@@ -8,7 +8,7 @@ import 'package:appdressbook/auth/repositories/auth_repository.dart';
 import 'package:appdressbook/config/config_repository.dart';
 import 'package:appdressbook/utils/dio_get.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';

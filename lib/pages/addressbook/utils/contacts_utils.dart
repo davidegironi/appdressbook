@@ -3,7 +3,7 @@
 /// Please refer to LICENSE file for licensing information
 library;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // randomized color for the avatar
 Color getAvatarColor(String seed) {

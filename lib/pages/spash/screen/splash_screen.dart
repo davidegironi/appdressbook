@@ -7,7 +7,7 @@ import 'package:appdressbook/main/app_themedata.dart';
 import 'package:appdressbook/main/body_scaffold.dart';
 import 'package:appdressbook/main/main_widget.dart';
 import 'package:appdressbook/utils/loading_spinner.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SplashScreen extends StatelessWidget {
   static const String routeName = '/splash';

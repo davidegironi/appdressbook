@@ -13,7 +13,7 @@ import 'package:appdressbook/pages/privacypolicy/screen/privacypolicy_screen.dar
 import 'package:appdressbook/pages/termsandconditions/screen/termsandconditions_screen.dart';
 import 'package:appdressbook/main/body_scaffold.dart';
 import 'package:appdressbook/main/main_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get_it/get_it.dart';
 
 class SettingsScreen extends StatefulWidget {

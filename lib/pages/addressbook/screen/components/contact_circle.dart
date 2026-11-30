@@ -5,7 +5,7 @@ library;
 
 import 'package:appdressbook/pages/addressbook/utils/contacts_utils.dart';
 import 'package:appdressbook/api/entities/appdressbookcontacts.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ContactCircle extends StatelessWidget {
   final AppDressBookContactsPersons contact;

@@ -6,7 +6,7 @@ library;
 import 'package:appdressbook/main/app_localization.dart';
 import 'package:appdressbook/main/body_scaffold.dart';
 import 'package:appdressbook/main/main_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class RouteErrorScreen extends StatelessWidget {
   final String? route;

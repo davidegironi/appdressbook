@@ -23,6 +23,9 @@ A sample API server application is available at address: https://appdressbookapi
 
 ## Development
 
+Requires Flutter 3.47.0 or newer and Dart 3.13.0 or newer.
+Material widgets use the official `material_ui` package instead of the deprecated `package:flutter/material.dart` library.
+
 If you want to contribute, or you found a bug, please send an e-mail to the software author.
 
 ## License

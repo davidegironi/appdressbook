@@ -10,10 +10,10 @@ import 'package:appdressbook/auth/bloc/auth_bloc.dart';
 import 'package:appdressbook/auth/repositories/auth_repository.dart';
 import 'package:appdressbook/pages/spash/screen/splash_screen.dart';
 import 'package:appdressbook/main/app_themedata.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
 import 'package:get_it/get_it.dart';
 
 class App extends StatefulWidget {

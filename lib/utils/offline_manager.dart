@@ -7,7 +7,7 @@ import 'dart:async';
 
 import 'package:appdressbook/main/app_localization.dart';
 import 'package:appdressbook/main/app_themedata.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:internet_connection_checker_plus/internet_connection_checker_plus.dart';
 
 class OfflineManager extends StatefulWidget {

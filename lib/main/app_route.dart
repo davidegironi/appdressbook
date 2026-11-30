@@ -13,7 +13,7 @@ import 'package:appdressbook/pages/privacypolicy/screen/privacypolicy_screen.dar
 import 'package:appdressbook/pages/settings/screen/settings_screen.dart';
 import 'package:appdressbook/pages/termsandconditions/screen/termsandconditions_screen.dart';
 import 'package:appdressbook/utils/routeerror_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppRoute {
   // name route handler
