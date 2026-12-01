@@ -26,6 +26,19 @@ A sample API server application is available at address: https://appdressbookapi
 Requires Flutter 3.47.0 or newer and Dart 3.13.0 or newer.
 Material widgets use the official `material_ui` package instead of the deprecated `package:flutter/material.dart` library.
 
+### Android release builds
+
+The Android build uses Gradle 9.5.0 and Android Gradle Plugin 9.3.1 with built-in Kotlin, matching the Flutter 3.50 toolchain.
+Configure release signing in `android/key.properties` with your keystore, then run:
+
+```sh
+flutter build apk --release
+flutter build appbundle --release
+```
+
+The release APK is written to `build/app/outputs/flutter-apk/app-release.apk` and the Play Store bundle to `build/app/outputs/bundle/release/app-release.aab`.
+Set the version and Android version code using `version: major.minor.patch+build` in `pubspec.yaml`.
+
 If you want to contribute, or you found a bug, please send an e-mail to the software author.
 
 ## License
